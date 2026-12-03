@@ -1,7 +1,6 @@
 //@ts-check
 import { Texto } from "./Texto.mjs";
 import { Rectangulo } from "./Figuras.mjs";
-import { Lienzo } from "../Mira-LienzoInteractivo.mjs";
 
 export class Parrafo extends Texto{
     #Recuadro;

@@ -1,5 +1,4 @@
 //@ts-check
-import { Rectangulo } from "./Figuras.mjs";
 export class Texto{
     #_posX;
     #_posY;

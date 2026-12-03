@@ -24,8 +24,8 @@ export function Libreto(lienzo){
     let hojaSpritesPez;
     let pez;
 
-    atlas_fondo = "/assets/atlas_fondo.webp";
-    hojaSpritesPez = "/assets/pez.png";
+    atlas_fondo = "./assets/atlas_fondo.webp";
+    hojaSpritesPez = "./assets/pez.png";
 
     libro = new Elemento(0,0,"Libro","#ffffff",lienzo.Escena);
 
