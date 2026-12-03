@@ -1,0 +1,43 @@
+#credito-udg{
+    width: 120px;
+    height: 38px;
+}
+#credito-cuchapala{
+    width: 120px;
+    height: 37px;
+}
+#credito-udg_plus{
+    width: 120px;
+    height: 35px;
+}
+#credito-salvaguarda{
+    width: 189px;
+    height: 69px;
+}
+#credito-prepa_chapala{
+    width: 120px;
+    height: 42px;
+}
+#credido-prepa_mezcala{
+    width: 120px;
+    height: 58px;
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #7c716b;
+    justify-content: center;
+    padding-left: 10vw;
+    padding-right: 10vw;
+    
+}
+
+footer *{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: auto;
+    margin-bottom: auto;
+}
