@@ -140,7 +140,7 @@ export class Lienzo extends HTMLElement{
     connectedCallback(){
         let enlinea = true; //Quizas se use pero no creo
         let debugInfo = new Texto(5,22,`Posición de ratón: 0 , 0`,"#320057",20);
-        let RatonDebug = new Sprite(256,0,"#0000C2",32,32,"/assets/raton.png",0,0,16,16);
+        let RatonDebug = new Sprite(256,0,"#0000C2",32,32,"./assets/raton.png",0,0,16,16);
         let XD = new Texto(0, 50,"No tocado","#000000", 32);
         let timeoutId; //variable para el reescalado (El cual aun no funciona);
 
